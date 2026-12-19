@@ -4,8 +4,6 @@ title: "Investigación de incidente con Elastic: un servidor Windows comprometid
 date: 2026-03-28
 categories: [Blue Team]
 tags: [SIEM, Elastic, Forense, Windows, Threat Hunting, Blue Team]
-destacado:
-  Blue Team: 4
 description: "Triaje de las alertas de un servidor Windows en Elastic SIEM: separo verdaderos y falsos positivos y reconstruyo la cadena de ataque, desde una sesión SMB anónima y fuerza bruta hasta la persistencia con una tarea programada y el acceso a la memoria de LSASS. Con línea temporal, indicadores, respuesta y mapeo a MITRE ATT&CK."
 image:
   path: /assets/img/posts/covers/Investigacion-Windows-Elastic.webp
